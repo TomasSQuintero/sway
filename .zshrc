@@ -66,6 +66,7 @@ bindkey '^f' forward-word
 # Colors
 # ----------------------------------------------------------------------------
 # export LS_COLORS='di=36:fi=0:ln=0:pi=0:so=0:do=0:bd=0:cd=0:or=0:mi=0:su=0:sg=0:tw=0:ow=0:st=0:ex=0'
+export LS_COLORS="${LS_COLORS}:ow=01;34:"
 alias ls='ls --color=auto --group-directories-first'
 alias grep='grep --color=auto'
 
