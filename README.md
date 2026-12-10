@@ -1,21 +1,5 @@
 # dotfiles
 
-## Includes
-
-- OS: Arch linux
-- WM: Sway
-- Bar: waybar
-- Launcher: rofi
-- Terminal: foot
-- Shell: zsh
-- Editor: neovim
-- File manager: Yazi
-- System info: Neofetch
-- Browser: zen-browser
-- Music player: rmpc
-- Notifications: dunst
-- Wallpapers: [folder](wallpaper/)
-
 ## images
 
 <table>
@@ -31,3 +15,19 @@
     <td colspan="2"><img src="assets/neofetch-yazi.png" alt="Neofetch and Yazi"></td>
   </tr>
 </table>
+
+## stack
+
+- OS: Arch linux
+- WM: Sway
+- Bar: waybar
+- Launcher: rofi
+- Terminal: foot
+- Shell: zsh
+- Editor: neovim
+- File manager: Yazi
+- System info: Neofetch
+- Browser: zen-browser
+- Music player: rmpc
+- Notifications: dunst
+- Wallpapers: [folder](wallpaper/)
